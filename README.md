@@ -18,9 +18,9 @@ Hope you'll enjoy your time spent here!
 
 - 🎓 I'm student at **[42](https://42.fr/en/homepage/) [Lausanne](https://42lausanne.ch/)**, soon graduated from its common core!
 
-- 🌱 I’m currently learning **C and C++**
+- 🌱 I’m currently learning **C C++ and JS**
 
-- 🔭 I’m currently working on **42 C++ projects**
+- 🔭 I’m currently working on **42 FINAL project🎉**
 
 - I like music and making things!
 
