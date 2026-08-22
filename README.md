@@ -40,7 +40,7 @@ Hope you'll enjoy your time spent here!
 ### Personnal Projects
 | Project | Description | Tech |
 |---------|-------------|------|
-| **[B-12](https://github.com/Loufok0/B-12)** | Arduino Nano project - inspo from [stray](https://en.wikipedia.org/wiki/Stray_(video_game))! | C++ |
+| **[B-12](https://github.com/Loufok0/B-12)** | Arduino Nano project - inspo from [stray](https://en.wikipedia.org/wiki/Stray_(video_game))! | C++, Arduino nano, Hardware|
 | **[Serv-itor](https://github.com/Loufok0/Serv-itor-self-hosted)** | Self-hosted music hub | HTML, CSS, JS, Python |
 | **[CLLib](https://github.com/Loufok0/CLLib)** | Command Line Interface Library (work in progress) | C++ |
 | **[Self-driving-car](https://github.com/Loufok0/Self-driving-car)** | Autonomous vehicle (work in progress) | Hardware, Raspberry Pi |
