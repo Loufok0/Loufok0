@@ -27,18 +27,25 @@ Hope you'll enjoy your time spent here!
 
 ## More on my projects
 
+### School Projects
 | Project | Description | Tech |
 |---------|-------------|------|
 | **[miniRT](https://github.com/Loufok0/miniRT)** | Raytracing project from 42 | C |
-| **[B-12](https://github.com/Loufok0/B-12)** | Arduino Nano project - inspo from [stray](https://en.wikipedia.org/wiki/Stray_(video_game))! | C++ |
 | **[CPP](https://github.com/Loufok0/CPP)** | C++ modules from 42 | C++ |
 | **[Webserv](https://github.com/Loufok0/Webserv)** | Web server project from 42 | C++, HTML, CSS, JS |
 | **[minishell](https://github.com/Loufok0/minishell)** | Custom Unix shell project from 42 | C |
-| **[Serv-itor](https://github.com/Loufok0/Serv-itor-self-hosted)** | Self-hosted music hub | HTML, CSS, JS, Python |
-| **[CLLib](https://github.com/Loufok0/CLLib)** | Command Line Interface Library (work in progress) | C++ |
 | **[fdf](https://github.com/Loufok0/fdf)** | First graphical project from 42 | C |
 | **[Inception](https://github.com/Loufok0/Inception)** | Docker infrastructure | Docker, Shell, PHP |
+
+### Personnal Projects
+| Project | Description | Tech |
+|---------|-------------|------|
+| **[B-12](https://github.com/Loufok0/B-12)** | Arduino Nano project - inspo from [stray](https://en.wikipedia.org/wiki/Stray_(video_game))! | C++ |
+| **[Serv-itor](https://github.com/Loufok0/Serv-itor-self-hosted)** | Self-hosted music hub | HTML, CSS, JS, Python |
+| **[CLLib](https://github.com/Loufok0/CLLib)** | Command Line Interface Library (work in progress) | C++ |
 | **[Self-driving-car](https://github.com/Loufok0/Self-driving-car)** | Autonomous vehicle (work in progress) | Hardware, Raspberry Pi |
+
+
 
 ## Technical Skills
 
