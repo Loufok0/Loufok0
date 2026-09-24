@@ -18,7 +18,7 @@ Hope you'll enjoy your time spent here!
 
 - 🎓 I'm student at **[42](https://42.fr/en/homepage/) [Lausanne](https://42lausanne.ch/)**, soon graduated from its common core!
 
-- 🌱 I’m currently learning **C C++ and JS**
+- 🌱 I’m currently learning **C C++ JS and ASM**
 
 - 🔭 I’m currently working on **42 FINAL project🎉**
 
@@ -36,6 +36,7 @@ Hope you'll enjoy your time spent here!
 | **[minishell](https://github.com/Loufok0/minishell)** | Custom Unix shell project from 42 | C |
 | **[fdf](https://github.com/Loufok0/fdf)** | First graphical project from 42 | C |
 | **[Inception](https://github.com/Loufok0/Inception)** | Docker infrastructure | Docker, Shell, PHP |
+| **[Libasm](https://github.com/Loufok0/libasm)** | Assembly library | Assembly |
 
 ### Personnal Projects
 | Project | Description | Tech |
