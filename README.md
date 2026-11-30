@@ -56,6 +56,7 @@ Hope you'll enjoy your time spent here!
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python)
+![ASM](https://img.shields.io/badge/-ASM-A8B9CC?style=flat-square&logo=asm)
 ![Shell](https://img.shields.io/badge/-Shell-121011?style=flat-square&logo=gnu-bash)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript)
 
