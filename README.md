@@ -3,7 +3,7 @@
 Welcome to my profile!
 
 I'm a passionate developer interested in creative and technical projects.<br>
-Here you'll find my work in C, C++, and various other technologies.<br>
+Here you'll find my work in C, C++, ASM, Python and various other technologies.<br>
 
 While reading, you may wanna try listening to one of my personnal recommendation:
 
@@ -16,13 +16,13 @@ Hope you'll enjoy your time spent here!
 
 ## Me summarized
 
-- 🎓 I'm student at **[42](https://42.fr/en/homepage/) [Lausanne](https://42lausanne.ch/)**, soon graduated from its common core!
+- 🎓 I'm graduated from **[42](https://42.fr/en/homepage/) [Lausanne](https://42lausanne.ch/)** common core!
 
-- 🌱 I’m currently learning **C C++ JS and ASM**
+- 🌱 I’m currently learning **ASM and Python**
 
-- 🔭 I’m currently working on **42 FINAL project🎉**
+- 🔭 I’m currently working on **[Libasm](https://github.com/Loufok0/libasm) and [Piscine Python](https://github.com/Loufok0/Piscine_python)**
 
-- I like music and making things!
+- 💜 I like music and making things!
 
 
 ## More on my projects
@@ -30,13 +30,14 @@ Hope you'll enjoy your time spent here!
 ### School Projects
 | Project | Description | Tech |
 |---------|-------------|------|
-| **[miniRT](https://github.com/Loufok0/miniRT)** | Raytracing project from 42 | C |
+| **[miniRT](https://github.com/Loufok0/miniRT)** | Raytracing project from 42 | C: [42mathft](https://github.com/neon-05/42_matft) |
 | **[CPP](https://github.com/Loufok0/CPP)** | C++ modules from 42 | C++ |
 | **[Webserv](https://github.com/Loufok0/Webserv)** | Web server project from 42 | C++, HTML, CSS, JS |
-| **[minishell](https://github.com/Loufok0/minishell)** | Custom Unix shell project from 42 | C |
-| **[fdf](https://github.com/Loufok0/fdf)** | First graphical project from 42 | C |
+| **[minishell](https://github.com/Loufok0/minishell)** | Custom Unix shell project from 42 | C|
+| **[fdf](https://github.com/Loufok0/fdf)** | First graphical project from 42 | C: [Minilibx](https://github.com/42Paris/minilibx-linux) |
 | **[Inception](https://github.com/Loufok0/Inception)** | Docker infrastructure | Docker, Shell, PHP |
 | **[Libasm](https://github.com/Loufok0/libasm)** | Assembly library | Assembly |
+| **[Piscine Python](https://github.com/Loufok0/Piscine_python)** | Python Learning modules | Python: NumPy,<br>Pandas, Matplotlib, Pillow|
 
 ### Personnal Projects
 | Project | Description | Tech |
